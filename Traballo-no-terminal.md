@@ -1,7 +1,8 @@
 * Uso iTerm2 e brew
 # zsh
-* Instalado zsh 
-* Ficheiro de configuración: [.zshrc](https://github.com/irocho/dotfiles/blob/master/.zshrc)
+* instalado zsh
+* instalado Ohmyzsh! 
+* ficheiro de configuración: [.zshrc](https://github.com/irocho/dotfiles/blob/master/.zshrc)
 
 
 # vim
