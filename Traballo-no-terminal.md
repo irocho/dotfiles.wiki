@@ -4,6 +4,10 @@
 * instalado Ohmyzsh! 
 * ficheiro de configuración: [.zshrc](https://github.com/irocho/dotfiles/blob/master/.zshrc)
 
+# ranger
+* instalado
+*creados ficheiros de configuración para fabricar ~/.config/ranger/rc.conf
+
 
 # vim
 
