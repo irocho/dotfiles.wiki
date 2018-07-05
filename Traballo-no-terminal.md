@@ -6,7 +6,7 @@
 
 # ranger
 * instalado
-*creados ficheiros de configuración para fabricar ~/.config/ranger/rc.conf
+* creados ficheiros de configuración para fabricar ~/.config/ranger/rc.conf
 
 
 # vim
