@@ -10,6 +10,5 @@
 
 
 # vim
-
 * actualizado con brew
 * ficheiro de configuración: [.vimrc](https://github.com/irocho/dotfiles/blob/master/.vimrc)
