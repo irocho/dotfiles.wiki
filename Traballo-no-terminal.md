@@ -12,3 +12,6 @@
 # vim
 * actualizado con brew
 * ficheiro de configuración: [.vimrc](https://github.com/irocho/dotfiles/blob/master/.vimrc)
+
+# zsh de oficio
+chsh -s $(which zsh)
