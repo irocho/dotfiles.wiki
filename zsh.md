@@ -1,0 +1,1 @@
+* [instalado Ohmyzsh!](https://github.com/robbyrussell/oh-my-zsh)
