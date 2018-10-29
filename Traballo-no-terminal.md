@@ -1,7 +1,6 @@
 * Uso iTerm2 e brew
 # zsh
 * instalado zsh
-* [instalado Ohmyzsh!](https://github.com/robbyrussell/oh-my-zsh)
 * ficheiro de configuración: [.zshrc](https://github.com/irocho/dotfiles/blob/master/.zshrc)
 
 # ranger
